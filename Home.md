@@ -1,6 +1,6 @@
 Welcome to the hs3-qr-stickers wiki!
 
-# Various label printer types:
+# Various label printers:
 
 - [Dymo 160](https://download.dymo.com/dymo/user-guides/LabelManager/LM160/LM160_UserGuide_pl.pdf) -  prints from keyboard
 
